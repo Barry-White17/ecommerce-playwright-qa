@@ -5,7 +5,7 @@ A QA portfolio project demonstrating functional and regression testing
 of an e-commerce application using Playwright and JavaScript.
 
 ## Application
-SauceDemo: https://www.saucedemo.com
+PlayWright PlayGround: https://playwright-playground.com/
 
 ## Testing scope
 - Authentication
